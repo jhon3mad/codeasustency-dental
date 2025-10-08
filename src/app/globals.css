@@ -302,3 +302,11 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+/* Agregar puntero del cursor a los botones de forma predeterminada: esto proviene de los documentos de Tailwind */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
